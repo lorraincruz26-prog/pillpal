@@ -1,0 +1,549 @@
+/* SweetAlert Medicine Reminder Styles */
+
+/* Override SweetAlert styles for medicine reminders */
+.medicine-reminder-popup {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif !important;
+    border-radius: 16px !important;
+    padding: 2rem !important;
+    max-width: 600px !important;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4) !important;
+    pointer-events: auto !important;
+    user-select: auto !important;
+}
+
+/* Ensure SweetAlert overlay allows interaction */
+.swal2-container {
+    pointer-events: auto !important;
+}
+
+.swal2-popup {
+    pointer-events: auto !important;
+}
+
+.medicine-reminder-popup .swal2-title {
+    font-size: 1.5rem !important;
+    font-weight: 600 !important;
+    margin-bottom: 1rem !important;
+    color: #333 !important;
+}
+
+.medicine-reminder-popup .swal2-html-container {
+    margin: 0 !important;
+    padding: 0 !important;
+    text-align: left !important;
+}
+
+/* Medicine content styling */
+.sweet-alert-medicine-content {
+    margin-bottom: 1.5rem;
+}
+
+.medicine-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #e9ecef;
+}
+
+.medicine-icon {
+    width: 50px;
+    height: 50px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 20px;
+    margin-right: 1rem;
+    flex-shrink: 0;
+}
+
+.medicine-info h4.medicine-name {
+    margin: 0 0 0.5rem 0;
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #333;
+}
+
+.medicine-details {
+    display: flex;
+    gap: 0.5rem;
+    font-size: 0.9rem;
+    color: #6c757d;
+    flex-wrap: wrap;
+}
+
+.time-info {
+    margin-bottom: 1rem;
+}
+
+.scheduled-time,
+.time-remaining,
+.overdue-indicator {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.95rem;
+    padding: 0.5rem;
+    border-radius: 8px;
+    margin-bottom: 0.5rem;
+}
+
+.scheduled-time {
+    background: #f8f9fa;
+    color: #495057;
+}
+
+.time-remaining {
+    background: #d1ecf1;
+    color: #0c5460;
+}
+
+.overdue-indicator {
+    background: #f8d7da;
+    color: #721c24;
+    font-weight: 500;
+}
+
+.medicine-notes {
+    background: #f8f9fa;
+    padding: 0.75rem 1rem;
+    border-radius: 8px;
+    border-left: 4px solid #667eea;
+    margin-bottom: 1rem;
+    color: #495057;
+    font-size: 0.9rem;
+}
+
+.medicine-notes i {
+    color: #667eea;
+    margin-right: 0.5rem;
+}
+
+.critical-warning {
+    background: linear-gradient(135deg, #ff6b6b 0%, #ee5a52 100%);
+    color: white;
+    padding: 0.75rem 1rem;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.snooze-info {
+    text-align: center;
+    color: #6c757d;
+    font-size: 0.8rem;
+    margin-bottom: 1rem;
+}
+
+/* Action buttons styling */
+.sweet-alert-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.sweet-alert-actions .primary-btn {
+    background: linear-gradient(135deg, #28a745 0%, #20c997 100%) !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 8px !important;
+    padding: 0.75rem 1.5rem !important;
+    font-size: 1rem !important;
+    font-weight: 500 !important;
+    cursor: pointer !important;
+    width: 100% !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 0.5rem !important;
+    transition: all 0.2s ease !important;
+}
+
+.sweet-alert-actions .primary-btn:hover {
+    background: linear-gradient(135deg, #218838 0%, #1aa085 100%) !important;
+    transform: translateY(-1px) !important;
+    box-shadow: 0 4px 12px rgba(40, 167, 69, 0.3) !important;
+}
+
+.secondary-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    justify-content: center;
+}
+
+.snooze-btn {
+    background: #f8f9fa !important;
+    color: #495057 !important;
+    border: 1px solid #dee2e6 !important;
+    border-radius: 6px !important;
+    padding: 0.5rem 1rem !important;
+    font-size: 0.9rem !important;
+    cursor: pointer !important;
+    transition: all 0.2s ease !important;
+    flex: 1;
+    min-width: 100px;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 0.25rem !important;
+}
+
+.snooze-btn:hover {
+    background: #e9ecef !important;
+    border-color: #adb5bd !important;
+    transform: translateY(-1px) !important;
+}
+
+.tertiary-btn {
+    background: #667eea !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 6px !important;
+    padding: 0.5rem 1rem !important;
+    font-size: 0.9rem !important;
+    cursor: pointer !important;
+    transition: all 0.2s ease !important;
+    flex: 1;
+    min-width: 120px;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 0.25rem !important;
+}
+
+.tertiary-btn:hover {
+    background: #5a6fd8 !important;
+    transform: translateY(-1px) !important;
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3) !important;
+}
+
+.snooze-disabled {
+    width: 100%;
+    background: #f8f9fa;
+    color: #6c757d;
+    border: 1px solid #dee2e6;
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    text-align: center;
+    font-size: 0.9rem;
+    font-style: italic;
+}
+
+/* Critical reminder styling */
+.medicine-reminder-popup.critical {
+    border: 2px solid #fd7e14 !important;
+    animation: critical-pulse 2s infinite !important;
+}
+
+@keyframes critical-pulse {
+    0%, 100% {
+        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4), 0 0 0 0 rgba(253, 126, 20, 0.7);
+    }
+    50% {
+        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4), 0 0 0 8px rgba(253, 126, 20, 0);
+    }
+}
+
+/* SweetAlert button container for side-by-side layout */
+.swal2-actions {
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    gap: 1rem !important;
+    flex-wrap: wrap !important;
+    margin-top: 1.5rem !important;
+}
+
+/* SweetAlert built-in button styling for consistent design */
+.swal2-confirm {
+    background: linear-gradient(135deg, #28a745 0%, #20c997 100%) !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 8px !important;
+    padding: 0.75rem 1.5rem !important;
+    font-size: 1rem !important;
+    font-weight: 600 !important;
+    cursor: pointer !important;
+    min-width: 180px !important;
+    height: 48px !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 0.5rem !important;
+    transition: all 0.2s ease !important;
+    box-shadow: 0 2px 4px rgba(40, 167, 69, 0.2) !important;
+}
+
+.swal2-confirm:hover {
+    background: linear-gradient(135deg, #218838 0%, #1aa085 100%) !important;
+    transform: translateY(-1px) !important;
+    box-shadow: 0 4px 12px rgba(40, 167, 69, 0.3) !important;
+}
+
+.swal2-confirm:active {
+    transform: translateY(0) !important;
+    box-shadow: 0 2px 4px rgba(40, 167, 69, 0.2) !important;
+}
+
+.swal2-confirm:focus {
+    outline: none !important;
+    box-shadow: 0 2px 4px rgba(40, 167, 69, 0.2), 0 0 0 3px rgba(40, 167, 69, 0.3) !important;
+}
+
+.swal2-cancel {
+    background: #f8f9fa !important;
+    color: #495057 !important;
+    border: 2px solid #dee2e6 !important;
+    border-radius: 8px !important;
+    padding: 0.75rem 1.5rem !important;
+    font-size: 1rem !important;
+    font-weight: 500 !important;
+    cursor: pointer !important;
+    min-width: 180px !important;
+    height: 48px !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 0.5rem !important;
+    transition: all 0.2s ease !important;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1) !important;
+}
+
+.swal2-cancel:hover {
+    background: #e9ecef !important;
+    border-color: #adb5bd !important;
+    transform: translateY(-1px) !important;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15) !important;
+}
+
+.swal2-cancel:active {
+    transform: translateY(0) !important;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1) !important;
+}
+
+.swal2-cancel:focus {
+    outline: none !important;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1), 0 0 0 3px rgba(108, 117, 125, 0.3) !important;
+}
+
+/* Ensure buttons are always clickable */
+.sweet-alert-actions button {
+    pointer-events: auto !important;
+    cursor: pointer !important;
+    position: relative !important;
+    z-index: 10000 !important;
+    user-select: none !important;
+    -webkit-user-select: none !important;
+    -moz-user-select: none !important;
+    -ms-user-select: none !important;
+}
+
+/* Specific button overrides to ensure clickability */
+.sweet-alert-actions .primary-btn,
+.sweet-alert-actions .snooze-btn,
+.sweet-alert-actions .tertiary-btn {
+    pointer-events: auto !important;
+    cursor: pointer !important;
+    position: relative !important;
+    z-index: 10001 !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+/* Ensure no overlays block button clicks */
+.sweet-alert-actions {
+    position: relative !important;
+    z-index: 10000 !important;
+    pointer-events: auto !important;
+}
+
+/* Close button styling */
+.medicine-reminder-close {
+    color: #6c757d !important;
+    font-size: 1.5rem !important;
+    transition: color 0.2s ease !important;
+}
+
+.medicine-reminder-close:hover {
+    color: #495057 !important;
+}
+
+/* Footer snooze buttons styling */
+.snooze-footer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    justify-content: center;
+    padding: 1rem 0 0 0;
+    border-top: 1px solid #e9ecef;
+    margin-top: 1rem;
+}
+
+.snooze-footer .snooze-btn {
+    background: #f8f9fa !important;
+    color: #495057 !important;
+    border: 1px solid #dee2e6 !important;
+    border-radius: 6px !important;
+    padding: 0.5rem 1rem !important;
+    font-size: 0.9rem !important;
+    cursor: pointer !important;
+    transition: all 0.2s ease !important;
+    flex: 1;
+    min-width: 100px;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 0.25rem !important;
+}
+
+.snooze-footer .snooze-btn:hover {
+    background: #e9ecef !important;
+    border-color: #adb5bd !important;
+    transform: translateY(-1px) !important;
+}
+
+.snooze-footer .snooze-disabled {
+    width: 100%;
+    background: #f8f9fa;
+    color: #6c757d;
+    border: 1px solid #dee2e6;
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    text-align: center;
+    font-size: 0.9rem;
+    font-style: italic;
+}
+
+/* Toast Notifications */
+.toast {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    z-index: 10001;
+    transform: translateX(400px);
+    transition: transform 0.3s ease;
+    max-width: 400px;
+    min-width: 300px;
+}
+
+.toast.visible {
+    transform: translateX(0);
+}
+
+.toast-content {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 16px;
+}
+
+.toast-success .toast-content i {
+    color: #28a745;
+}
+
+.toast-error .toast-content i {
+    color: #dc3545;
+}
+
+.toast-success {
+    border-left: 4px solid #28a745;
+}
+
+.toast-error {
+    border-left: 4px solid #dc3545;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+    .medicine-reminder-popup {
+        padding: 1.5rem !important;
+        max-width: 90vw !important;
+    }
+
+    .secondary-buttons {
+        flex-direction: column;
+    }
+
+    .snooze-btn,
+    .tertiary-btn {
+        flex: none !important;
+        width: 100% !important;
+    }
+
+    .toast {
+        left: 10px;
+        right: 10px;
+        max-width: none;
+        min-width: auto;
+    }
+}
+
+@media (max-width: 480px) {
+    .medicine-reminder-popup {
+        padding: 1rem !important;
+    }
+
+    .medicine-header {
+        flex-direction: column;
+        text-align: center;
+        gap: 12px;
+    }
+
+    .medicine-icon {
+        margin-right: 0;
+    }
+}
+
+/* Loading Animation */
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.fa-spinner {
+    animation: spin 1s linear infinite;
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+    .medicine-reminder-popup,
+    .sweet-alert-actions button,
+    .toast {
+        transition: none;
+        animation: none;
+    }
+    
+    .medicine-reminder-popup.critical {
+        animation: none;
+    }
+    
+    .fa-spinner {
+        animation: none;
+    }
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+    .medicine-reminder-popup {
+        border: 2px solid;
+    }
+
+    .sweet-alert-actions button {
+        border: 2px solid;
+    }
+
+    .medicine-notes {
+        border: 2px solid;
+    }
+}
